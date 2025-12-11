@@ -1,0 +1,229 @@
+# ProjectSubWorks_Draft001
+
+Level1 ve önerilen Level2 kırılımları (taslak):
+
+## 01 PC Client
+- 01_01 PC Agent Core  
+  - 01_01_01 ServiceCore: Servis yaşam döngüsü, watchdog, auto-update/rollback, kaynak sınırları (CPU/RAM/IO)  
+  - 01_01_02 SyncEngine: Delta sync, retry/backoff, çatışma çözümü, snapshot kurtarma  
+  - 01_01_03 ProcessControl: Process listesi, başlat/durdur, güvenli kill, izinli süreçler  
+  - 01_01_04 UILayer: Yerel tray/mini UI, görev durumu, uyarı/engelleme bildirimi  
+  - 01_01_05 ChildInteraction: Görev tamamlama akışı, kanıt gönderme, basit anket/geri bildirim  
+  - 01_01_06 LocalStorage: Şifreli yerel depo, cache yönetimi, veri minimizasyonu  
+  - 01_01_07 AntiTamper: Servis kapatma engelleme, safe mode algılama, bütünlük kontrolü, tamper log/alert  
+  - 01_01_08 Logging: İstemci log formatı, log rotasyonu, hassas veri maskesi  
+  - 01_01_09 SecureCommunication: TLS/pinning, mesaj imzalama, kimlik doğrulama belirteçleri
+- 01_02 Activity Detection & Context  
+  - 01_02_01 DomainAppClassification: Domain/app sınıflandırma (eğitim/oyun/diğer)  
+  - 01_02_02 InteractionScoring: Mouse/klavye/focus sinyalleriyle etkileşim puanı  
+  - 01_02_03 FalsePositiveFiltering: Yanlış pozitif/negatif filtreleme, eşik ve süre kuralları  
+  - 01_02_04 ContextProfiles: Site/app bazlı bağlam profilleri, whitelist/blacklist entegrasyonu
+- 01_03 Task & Reward Client UI  
+  - 01_03_01 TaskListFiltersProgress: Görev listesi, filtreler, durum/ilerleme göstergesi  
+  - 01_03_02 TaskCompletionFlow: Görev tamamlama akışı (kanıt/foto/yorum opsiyonları)  
+  - 01_03_03 RewardShowcase: Ödül/rozet vitrini, erişilebilirlik/dil/dark-mode
+- 01_04 Engagement & Gamification  
+  - 01_04_01 BadgeLevelStreakRules: Rozet/level/streak kuralları ve tetikleyiciler  
+  - 01_04_02 CelebrationNotifications: Kutlama/snackbar/minigamification bildirimleri  
+  - 01_04_03 NudgeReminders: Nudge/hatırlatıcılar (çalışma zamanı, mola zamanı)
+- 01_05 Enforcement & Controls  
+  - 01_05_01 AppProcessBlocking: Uygulama/proses engelleme, domain/app allow/deny  
+  - 01_05_02 TemporaryOverrides: Geçici izin/override, okul/seyahat profilleri  
+  - 01_05_03 BreakTimers: Mola/break zamanlayıcıları, oyun süresi limitleri
+- 01_06 Sync & Offline Queue  
+  - 01_06_01 EventQueue: Olay kuyruğu, retry/backoff, sıraya alma politikaları  
+  - 01_06_02 DeltaCompression: Delta/payload küçültme, veri bütünlüğü kontrolleri  
+  - 01_06_03 ConflictResolution: Çatışma çözümü (client vs backend), offline özetleri
+- 01_07 Anti-Tamper & Integrity  
+  - 01_07_01 ServiceProtection: Servis/agent koruma, kill/safe-mode algılama  
+  - 01_07_02 IntegrityVerification: Bütünlük/hash kontrolü, ikili doğrulama, sertifika pinning  
+  - 01_07_03 AnomalyDetection: Anomali tespiti ve uyarı (CPU spike, event susması), tamper raporu
+- 01_08 Local Storage & Caching  
+  - 01_08_01 EncryptedStorage: Şifreli yerel veri (görevler, kurallar, token'lar)  
+  - 01_08_02 CacheManagement: Cache geçerlilik/TTL, boyut yönetimi, temizleme stratejisi  
+  - 01_08_03 DataMinimization: Hassas veri maskeleme, minimum veri tutma ilkesi
+- 01_09 Telemetry & Crash Collection  
+  - 01_09_01 EventSchemaMetrics: Olay şeması ve metrikler (performans, engelleme, senk, UX)  
+  - 01_09_02 CrashCollector: Crash/panic toplayıcı, sembolleme/stack upload, hız sınırlama  
+  - 01_09_03 SamplingPII: Örnekleme ve PII temizliği, log korelasyon kimlikleri
+
+## 02 Mobile Parent App
+- 02_01 Onboarding & Templates  
+  - 02_01_01 AgeBasedTemplates: Yaşa/segment'e göre hazır kural/görev şablonları, hızlı sihirbaz  
+  - 02_01_02 ProfileQuestionnaire: Profil anketi, ilgi alanı/okul programı girişi  
+  - 02_01_03 DevicePairingGuide: İlk cihaz/ajan eşleştirme rehberi
+- 02_02 Task & Rule Management  
+  - 02_02_01 TaskRuleCreation: Görev oluşturma/atama, kural ayarı, geçici izin/whitelist  
+  - 02_02_02 ProfileModes: Okul/seyahat modu profilleri, süre/slot bazlı kurallar  
+  - 02_02_03 BulkEditing: Toplu düzenleme ve versiyonlama
+- 02_03 Live Monitoring & Summaries  
+  - 02_03_01 RealTimeStatus: Anlık durum (aktif cihaz, oturum, görev ilerlemesi)  
+  - 02_03_02 SummaryReports: Günlük/haftalık özet, hedefe göre aksiyon önerileri  
+  - 02_03_03 UsageBreakdown: Eğitim/oyun kullanım ayrımı raporu
+- 02_04 Notifications & Approvals  
+  - 02_04_01 PushNotifications: Push bildirimleri, önem derecesi, sessize alma pencereleri  
+  - 02_04_02 ApprovalFlows: Önemli değişiklikler için onay akışları, ebeveyn çift onayı opsiyonu  
+  - 02_04_03 QuickResponse: İzin/override istekleri için hızlı yanıt
+- 02_05 Rewards & Store  
+  - 02_05_01 RewardCatalog: Ödül/rozet kataloğu, puan/jeton kullanımı  
+  - 02_05_02 RequestApprovalCycle: Çocuk isteği → ebeveyn onay döngüsü  
+  - 02_05_03 DeliveryConstraints: Teslim/geri alma, tarih/süre kısıtları
+- 02_06 Accessibility & Localization  
+  - 02_06_01 LocalizationUI: Dil/locale, büyük metin, renk kontrastı/dark mode  
+  - 02_06_02 AccessibilityShortcuts: Erişilebilirlik kısayolları, sesli yardım  
+  - 02_06_03 RegionalSettings: Bölgesel saat/takvim uyumu
+
+## 03 Backend API & Cloud Services
+- 03_01 API Gateway & AuthZ  
+  - 03_01_01 JWTOAuthRBAC: JWT/OAuth2, refresh/rotate, RBAC/ABAC  
+  - 03_01_02 RateLimitThrottling: Rate limit/throttling, IP/domain allowlist  
+  - 03_01_03 VersioningSchema: Versiyonlama, schema contract, health endpoints
+- 03_02 Task Service  
+  - 03_02_01 TaskCRUD: Görev CRUD, durum geçişleri, özetler  
+  - 03_02_02 EvidenceReviewFlow: Kanıt/review akışı, ebeveyn onayı entegrasyonu  
+  - 03_02_03 IndexingCache: İndeksleme/pagination ve cache katmanı
+- 03_03 Rule Engine Service  
+  - 03_03_01 RuleManagement: Zaman/site/app kuralları, istisnalar/override  
+  - 03_03_02 PolicyEvaluationAPI: Politika değerlendirme API'si, audit izi  
+  - 03_03_03 PolicyVersioning: Politika versiyonlama ve yayınlama
+- 03_04 Activity Inference Service  
+  - 03_04_01 ContextClassification: Site/app bağlamı, pattern analizi, eğitim/oyun sınıflandırma  
+  - 03_04_02 InteractionScoring: Etkileşim skoru (mouse/klavye/focus), yanlış-pozitif filtreleme  
+  - 03_04_03 ModelUpdates: Model/heuristic güncellemeleri ve güven skoru
+- 03_05 Rewards & Gamification Service  
+  - 03_05_01 RewardRules: Rozet/puan/level kuralları, ödül kataloğu yönetimi  
+  - 03_05_02 DeliveryExpiry: Teslim/geri alma, süre/son kullanma kontrolleri  
+  - 03_05_03 EventTriggers: Event-driven tetikleyiciler (görev tamam, streak vb.)
+- 03_06 User/Device Management  
+  - 03_06_01 FamilyStructure: Aile yapısı, roller, davet/onay akışları  
+  - 03_06_02 DevicePairing: Cihaz eşleştirme/ayırma, güven seviyesi  
+  - 03_06_03 MultiDeviceSync: Çoklu cihaz senkronizasyonu
+- 03_07 Logging & Audit  
+  - 03_07_01 StructuredLogging: Yapılandırılmış log, PII maskesi  
+  - 03_07_02 AuditTrail: Denetim izi (kim, ne, ne zaman), saklama politikası  
+  - 03_07_03 SearchExport: Arama/filtre ve dışa aktarma
+- 03_08 Telemetry & Metrics  
+  - 03_08_01 PerformanceMetrics: İşlem/performans metrikleri, uyarı eşikleri  
+  - 03_08_02 HealthChecks: Sentetik sağlık kontrolleri, SLO/SLA takibi  
+  - 03_08_03 MonitoringDashboard: İzleme panosu/eksport (Prom/OTel)
+- 03_09 Storage & Backup  
+  - 03_09_01 BackupVersioning: Yedekleme, versiyonlama, veri yaşam döngüsü  
+  - 03_09_02 EncryptionKeyManagement: Şifreleme (at-rest/in-transit), anahtar yönetimi  
+  - 03_09_03 DataMinimizationRegional: Veri minimizasyonu ve bölgesel saklama kuralları
+
+## 04 Task & Schedule Engine
+- 04_01 Task Modeling  
+  - 04_01_01 TaskTypesTemplates: Görev türleri (eğitim/alışkanlık/ev işi), şablonlar  
+  - 04_01_02 TaskGroupsDependencies: Buket/görev grupları, bağımlılıklar  
+  - 04_01_03 GoalPointStreak: Hedef/puan/streak ilişkilendirmesi
+- 04_02 Scheduling  
+  - 04_02_01 DailyWeeklyPlan: Günlük/haftalık plan, zaman dilimi desteği  
+  - 04_02_02 HolidaySchoolMode: Tatil/okul modu, özel günler  
+  - 04_02_03 ReschedulingRules: Erteleme/yeniden planlama kuralları
+- 04_03 Completion & Evidence  
+  - 04_03_01 AutomaticSignals: Otomatik sinyaller (etkileşim süresi, site/app eşleşmesi)  
+  - 04_03_02 ManualApproval: Manuel onay, kanıt (foto/not), ebeveyn review  
+  - 04_03_03 PartialCompletion: Kısmi tamamlama ve yeniden açma
+- 04_04 Conflict & Priority Handling  
+  - 04_04_01 ConflictDetection: Çakışma tespiti, önceliklendirme kuralları  
+  - 04_04_02 PreemptionPolicies: Preemption/erteleme politikaları  
+  - 04_04_03 UserSuggestions: Kullanıcıya öneri: alternatif zaman/öneri
+- 04_05 Rewards Hook  
+  - 04_05_01 CompletionRewardTrigger: Tamamlama event → ödül/rozet tetikleme  
+  - 04_05_02 StreakUpdate: Streak/seri güncelleme  
+  - 04_05_03 ThresholdControl: Eşik kontrollü ödül verme (anti-abuse)
+
+## 05 Rule & Policy Engine
+- 05_01 Time/Usage Rules  
+  - 05_01_01 TimeSlotRules: Süre/slot bazlı kurallar, günlük/haftalık kotalar  
+  - 05_01_02 GameAppLimits: Oyun/uygulama süre limitleri, mola aralıkları  
+  - 05_01_03 TimezoneDST: Zaman dilimi ve yaz/kış saati uyumu
+- 05_02 Content & Site/App Rules  
+  - 05_02_01 DomainAppPolicies: Domain/app allow/deny, kategori bazlı politikalar  
+  - 05_02_02 EducationSitePriority: Eğitim siteleri için özel izin/öncelik  
+  - 05_02_03 RealTimeRuleUpdate: Anlık kural güncelleme ve cache invalidation
+- 05_03 Condition Evaluation  
+  - 05_03_01 ConditionCalculation: "1 saat eğitim etkileşimi" gibi koşulların hesaplanması  
+  - 05_03_02 ThresholdConfidence: Eşik ve güven skoru, yanlış-pozitif azaltma  
+  - 05_03_03 MultiSignalFusion: Çoklu sinyal birleşimi (site + etkileşim + süre)
+- 05_04 Exceptions & Overrides  
+  - 05_04_01 TemporaryOverrides: Geçici izin/override, ebeveyn onayı  
+  - 05_04_02 ProfileDateRanges: Okul/seyahat profilleri, tarih aralıkları  
+  - 05_04_03 LoggingRollback: Loglama ve geri alma
+- 05_05 Compliance & Privacy Guardrails  
+  - 05_05_01 DataMinimizationAge: Veri minimizasyonu, yaşa uygun politika  
+  - 05_05_02 PIIProtection: Mahrem içerik/PII koruması, maskeleme  
+  - 05_05_03 PolicyVersioningAudit: Politika versiyonlama ve denetim izi
+
+## 06 Identity, Family & Device Management
+- 06_01 Authentication  
+  - 06_01_01 MFAOptions: MFA opsiyonları, risk bazlı doğrulama  
+  - 06_01_02 DeviceBindingAuth: Cihaz bağlama/ayırma sırasında doğrulama  
+  - 06_01_03 SessionPolicies: Oturum süresi ve yenileme politikaları
+- 06_02 Roles & Permissions  
+  - 06_02_01 RoleMatrix: Ebeveyn/çocuk/admin matris, ince taneli yetki  
+  - 06_02_02 DelegationLimitedMode: Delegasyon (ek ebeveyn), kısıtlı mod  
+  - 06_02_03 PermissionVersioning: İzin seti versiyonlama
+- 06_03 Device Pairing & Trust  
+  - 06_03_01 AgentAccountPairing: Ajan–hesap eşleştirme, doğrulama kodu/QR  
+  - 06_03_02 DeviceTrustScore: Cihaz güven skoru, yeniden kayıt politikası  
+  - 06_03_03 LostStolenHandling: Kayıp/çalıntı bildirimi ve engelleme
+- 06_04 Data Privacy Controls  
+  - 06_04_01 ConsentManagement: İzin yönetimi, veri ihracı/indirme  
+  - 06_04_02 DeletionAnonymization: Silme/anonimleştirme talepleri  
+  - 06_04_03 RegionalPreferences: Bölgesel veri işleme tercihleri
+
+## 07 Notification System
+- 07_01 Push/Real-time  
+  - 07_01_01 MobilePushPCAlerts: Mobil push, PC içi uyarılar, önem seviyesi  
+  - 07_01_02 QuietHoursRetry: Sessize alma pencereleri, tekrar deneme  
+  - 07_01_03 DeliveryFeedback: Teslimat raporu ve geri bildirim
+- 07_02 Event Routing & Templates  
+  - 07_02_01 MultilingualTemplates: Çok dilli şablonlar, değişkenli içerik  
+  - 07_02_02 EventChannelMapping: Event → kanal eşleme (push, e-posta, PC uyarı)  
+  - 07_02_03 RateLimitPriority: Rate limit ve önceliklendirme
+- 07_03 Approval Flows  
+  - 07_03_01 ApprovalChain: İzin/override istekleri için onay zinciri  
+  - 07_03_02 DualParentApproval: Çift ebeveyn onayı opsiyonu  
+  - 07_03_03 SLAReminders: SLA/hatırlatma, otomatik zaman aşımı
+- 07_04 Digest & Summaries  
+  - 07_04_01 DailyWeeklyDigest: Günlük/haftalık özetler, ebeveyn raporları  
+  - 07_04_02 CustomizableContent: Özelleştirilebilir içerik (hedefler, uyarılar)  
+  - 07_04_03 SchedulingABTesting: Gönderim zamanlaması ve A/B denemeleri
+
+## 08 Security & Anti-Tamper System
+- 08_01 Anti-Tamper  
+  - 08_01_01 ServiceKillPrevention: Servis kapatma/kill engelleme, safe mode algılama  
+  - 08_01_02 DebuggerVMDetection: Debugger/VM tespiti, self-heal/auto-restart  
+  - 08_01_03 TamperReporting: Tamper olaylarının güvenli raporu
+- 08_02 Integrity & Pinning  
+  - 08_02_01 CertificatePinning: Sertifika pinning, ikili/bütünlük hash'leri  
+  - 08_02_02 SignatureVerification: İmza doğrulama, güncelleme paket kontrolü  
+  - 08_02_03 ConfigValidation: Konfig doğrulama ve kilitleme
+- 08_03 Anomaly Detection  
+  - 08_03_01 AgentBehaviorAnomalies: Ajan davranış anomali sinyalleri (CPU spike, event susması)  
+  - 08_03_02 ThresholdPolicies: Eşik/uyarı politikaları, otomatik aksiyonlar  
+  - 08_03_03 CorrelationAnalysis: Korelasyon (telemetry + tamper log)
+- 08_04 Data Protection  
+  - 08_04_01 EndToEndEncryption: Uçtan uca şifreleme, anahtar yönetimi  
+  - 08_04_02 SensitiveDataMasking: Hassas veri maskeleme/ayrıştırma  
+  - 08_04_03 PrivacyPolicyEnforcement: Gizlilik politikası uygulamaları, denetim izi
+
+## 09 Admin Panel
+- 09_01 User & Family Admin  
+  - 09_01_01 AccountRoleManagement: Hesap/rol yönetimi, davet/onay akışları  
+  - 09_01_02 FamilyStructureEditing: Aile yapısı düzenleme, cihaz görünürlüğü  
+  - 09_01_03 RestrictedReadOnlyUsers: Kısıtlı/okuma modu kullanıcıları
+- 09_02 Logs & Audit Review  
+  - 09_02_01 SecureLogSearch: Güvenli log arama/filtre, PII maskesi  
+  - 09_02_02 AuditTrailReview: Denetim izi inceleme, export  
+  - 09_02_03 RetentionPolicySettings: Saklama politikası ayarları
+- 09_03 System Monitoring  
+  - 09_03_01 MetricsDashboard: Metrik dashboard (API, senk, bildirim), uyarılar  
+  - 09_03_02 HealthChecksQueue: Sağlık kontrolleri, kuyruk/backlog izleme  
+  - 09_03_03 CapacityErrorTrends: Kapasite ve hata oranı trendleri
+- 09_04 Content/Policy Catalog  
+  - 09_04_01 RuleTemplatePackages: Kural/şablon paketleri, versiyonlama  
+  - 09_04_02 PublishingRollback: Yayınlama/geri alma, rollout/rollback  
+  - 09_04_03 LocalizedContentManagement: Dil/locale destekli içerik yönetimi
+

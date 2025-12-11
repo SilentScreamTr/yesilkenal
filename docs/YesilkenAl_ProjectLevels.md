@@ -1,0 +1,380 @@
+# YesilkenAl Project Levels
+
+Level1 ve önerilen Level2 kırılımları (taslak):
+
+## 01 Seller Mobile App
+- 01_01 SMA Onboarding & Registration
+  - 01_01_01 SMA_OR SellerRegistration: Satıcı kayıt akışı, kimlik doğrulama, belge yükleme
+  - 01_01_02 SMA_OR LocationVerification: Konum doğrulama, tarla/bahçe adresi kaydı, harita entegrasyonu
+  - 01_01_03 SMA_OR ProfileSetup: Profil kurulumu, iletişim bilgileri, banka hesap bilgileri
+- 01_02 SMA Product Management
+  - 01_02_01 SMA_PM ProductCreation: Ürün oluşturma, fotoğraf yükleme, ürün bilgileri girişi
+  - 01_02_02 SMA_PM ProductDetails: Üretim tarihi, hasat tarihi, ilaçlama bilgileri, sertifikasyon bilgileri
+  - 01_02_03 SMA_PM ProductPhotos: Çoklu fotoğraf yükleme, fotoğraf düzenleme, galeri yönetimi
+  - 01_02_04 SMA_PM ProductCategories: Ürün kategorileri, etiketleme, arama optimizasyonu
+- 01_03 SMA Inventory Management
+  - 01_03_01 SMA_IM StockTracking: Günlük stok takibi, stok güncelleme, stok geçmişi
+  - 01_03_02 SMA_IM StockAlerts: Düşük stok uyarıları, stok bitme bildirimleri
+  - 01_03_03 SMA_IM BatchManagement: Parti yönetimi, son kullanma tarihi takibi
+- 01_04 SMA Order Management
+  - 01_04_01 SMA_OM OrderList: Sipariş listesi, sipariş durumu, filtreleme
+  - 01_04_02 SMA_OM OrderDetails: Sipariş detayları, müşteri bilgileri, teslimat bilgileri
+  - 01_04_03 SMA_OM OrderStatusUpdate: Sipariş durumu güncelleme, hazırlık durumu bildirimi
+  - 01_04_04 SMA_OM OrderHistory: Geçmiş siparişler, sipariş raporları
+- 01_05 SMA Delivery Preparation
+  - 01_05_01 SMA_DP PackagePreparation: Paketleme, ağırlık ölçümü, paket fotoğrafı
+  - 01_05_02 SMA_DP CourierHandover: Kurye teslim alma, imza/onay, teslimat zamanı
+  - 01_05_03 SMA_DP DeliveryTracking: Teslimat takibi, kurye konum bilgisi
+- 01_06 SMA Financial Management
+  - 01_06_01 SMA_FM EarningsDashboard: Kazanç panosu, günlük/haftalık/aylık özet
+  - 01_06_02 SMA_FM CommissionTracking: Komisyon takibi, kesinti detayları
+  - 01_06_03 SMA_FM PayoutManagement: Ödeme talepleri, banka hesap yönetimi, ödeme geçmişi
+- 01_07 SMA Notifications & Alerts
+  - 01_07_01 SMA_NA OrderNotifications: Yeni sipariş bildirimleri, sipariş durumu değişiklikleri
+  - 01_07_02 SMA_NA StockAlerts: Stok uyarıları, kritik seviye bildirimleri
+  - 01_07_03 SMA_NA SystemNotifications: Sistem bildirimleri, güncellemeler, duyurular
+- 01_08 SMA Profile & Settings
+  - 01_08_01 SMA_PS ProfileEditing: Profil düzenleme, fotoğraf güncelleme
+  - 01_08_02 SMA_PS BusinessHours: Çalışma saatleri, müsaitlik durumu
+  - 01_08_03 SMA_PS NotificationSettings: Bildirim ayarları, sessiz saatler
+  - 01_08_04 SMA_PS LanguageLocalization: Dil seçimi, bölgesel ayarlar
+
+## 02 Customer Mobile App
+- 02_01 CMA Onboarding & Registration
+  - 02_01_01 CMA_OR CustomerRegistration: Müşteri kayıt akışı, telefon/email doğrulama
+  - 02_01_02 CMA_OR AddressManagement: Adres yönetimi, teslimat adresi kaydı, konum seçimi
+  - 02_01_03 CMA_OR ProfileSetup: Profil kurulumu, tercih ayarları
+- 02_02 CMA Product Discovery
+  - 02_02_01 CMA_PD ProductSearch: Ürün arama, filtreleme, kategoriye göre arama
+  - 02_02_02 CMA_PD LocationBasedSearch: Konum bazlı arama, 10km çap içi ürünler, il bazlı filtreleme
+  - 02_02_03 CMA_PD ProductDetails: Ürün detay sayfası, fotoğraflar, üretici bilgileri, sertifikasyon
+  - 02_02_04 CMA_PD SellerProfile: Satıcı profili, değerlendirmeler, geçmiş ürünler
+- 02_03 CMA Shopping Cart & Checkout
+  - 02_03_01 CMA_SC ShoppingCart: Sepet yönetimi, ürün ekleme/çıkarma, miktar güncelleme
+  - 02_03_02 CMA_SC MinimumOrderValidation: Minimum sipariş tutarı kontrolü, uyarı mesajları
+  - 02_03_03 CMA_SC TimeSlotSelection: Zaman slotu seçimi (09-12, 12-15, 15-18, 18-21), slot müsaitlik kontrolü
+  - 02_03_04 CMA_SC DeliveryFeeCalculation: Kargo ücreti hesaplama, ücretsiz kargo eşiği kontrolü
+  - 02_03_05 CMA_SC OrderSummary: Sipariş özeti, toplam tutar, ödeme yöntemi seçimi
+- 02_04 CMA Order Management
+  - 02_04_01 CMA_OM ActiveOrders: Aktif siparişler, sipariş durumu takibi
+  - 02_04_02 CMA_OM OrderTracking: Gerçek zamanlı sipariş takibi, kurye konumu, tahmini varış süresi
+  - 02_04_03 CMA_OM OrderHistory: Geçmiş siparişler, sipariş detayları, tekrar sipariş
+  - 02_04_04 CMA_OM OrderCancellation: Sipariş iptali, iptal nedenleri, iade süreci
+- 02_05 CMA Delivery Tracking
+  - 02_05_01 CMA_DT RealTimeTracking: Gerçek zamanlı kurye takibi, harita görünümü
+  - 02_05_02 CMA_DT DeliveryStatusUpdates: Teslimat durumu güncellemeleri (yola çıktı, teslim alındı, yaklaşıyor, teslim edildi)
+  - 02_05_03 CMA_DT DeliveryConfirmation: Teslimat onayı, imza/onay, teslim alan kişi bilgisi
+- 02_06 CMA Payment Management
+  - 02_06_01 CMA_PM PaymentMethods: Ödeme yöntemleri, kart kaydetme, cüzdan entegrasyonu
+  - 02_06_02 CMA_PM PaymentProcessing: Ödeme işleme, ödeme onayı, ödeme geçmişi
+  - 02_06_03 CMA_PM RefundManagement: İade talepleri, iade durumu takibi
+- 02_07 CMA Reviews & Ratings
+  - 02_07_01 CMA_RR ProductReview: Ürün değerlendirme, yıldız puanlama, yorum yazma
+  - 02_07_02 CMA_RR SellerReview: Satıcı değerlendirme, genel deneyim puanı
+  - 02_07_03 CMA_RR ReviewHistory: Yazılan değerlendirmeler, düzenleme/silme
+- 02_08 CMA Notifications & Alerts
+  - 02_08_01 CMA_NA OrderNotifications: Sipariş durumu bildirimleri, teslimat bildirimleri
+  - 02_08_02 CMA_NA PromotionalNotifications: Kampanya bildirimleri, yeni ürün bildirimleri
+  - 02_08_03 CMA_NA DeliveryAlerts: Teslimat uyarıları, kurye yaklaşıyor bildirimi
+- 02_09 CMA Favorites & Wishlist
+  - 02_09_01 CMA_FW FavoriteProducts: Favori ürünler, favorilere ekleme/çıkarma
+  - 02_09_02 CMA_FW FavoriteSellers: Favori satıcılar, takip etme
+  - 02_09_03 CMA_FW Wishlist: İstek listesi, hatırlatıcılar
+- 02_10 CMA Profile & Settings
+  - 02_10_01 CMA_PS ProfileEditing: Profil düzenleme, fotoğraf güncelleme
+  - 02_10_02 CMA_PS AddressBook: Adres defteri, varsayılan adres seçimi
+  - 02_10_03 CMA_PS NotificationSettings: Bildirim tercihleri, sessiz saatler
+  - 02_10_04 CMA_PS LanguageLocalization: Dil seçimi, bölgesel ayarlar
+
+## 03 Backend API & Cloud Services
+- 03_01 BACS API Gateway & Authentication
+  - 03_01_01 BACS_AGA JWTOAuthRBAC: JWT/OAuth2 kimlik doğrulama, refresh token, RBAC/ABAC yetkilendirme
+  - 03_01_02 BACS_AGA RateLimitThrottling: Rate limiting, throttling, IP/domain allowlist
+  - 03_01_03 BACS_AGA VersioningSchema: API versiyonlama, schema contract, health endpoints
+  - 03_01_04 BACS_AGA MultiRoleAuth: Çoklu rol desteği (satıcı, müşteri, kurye, admin)
+- 03_02 BACS User Management Service
+  - 03_02_01 BACS_UMS UserCRUD: Kullanıcı CRUD işlemleri, profil yönetimi
+  - 03_02_02 BACS_UMS RoleManagement: Rol yönetimi, yetki matrisi, rol atama
+  - 03_02_03 BACS_UMS UserVerification: Kullanıcı doğrulama, telefon/email doğrulama, belge doğrulama
+  - 03_02_04 BACS_UMS AccountStatus: Hesap durumu yönetimi, askıya alma, aktif/pasif durum
+- 03_03 BACS Product Service
+  - 03_03_01 BACS_PS ProductCRUD: Ürün CRUD işlemleri, ürün yönetimi
+  - 03_03_02 BACS_PS ProductSearch: Ürün arama, filtreleme, indeksleme
+  - 03_03_03 BACS_PS ProductCategorization: Ürün kategorilendirme, etiketleme, sınıflandırma
+  - 03_03_04 BACS_PS ProductValidation: Ürün doğrulama, içerik moderasyonu, uygunluk kontrolü
+  - 03_03_05 BACS_PS ProductMedia: Ürün medya yönetimi, fotoğraf depolama, CDN entegrasyonu
+- 03_04 BACS Inventory Service
+  - 03_04_01 BACS_IS StockManagement: Stok yönetimi, stok güncelleme, stok geçmişi
+  - 03_04_02 BACS_IS StockReservation: Stok rezervasyonu, sipariş için stok ayırma
+  - 03_04_03 BACS_IS StockAlerts: Stok uyarı sistemi, düşük stok bildirimleri
+  - 03_04_04 BACS_IS BatchTracking: Parti takibi, son kullanma tarihi yönetimi
+- 03_05 BACS Order Service
+  - 03_05_01 BACS_OS OrderCRUD: Sipariş CRUD işlemleri, sipariş oluşturma
+  - 03_05_02 BACS_OS OrderValidation: Sipariş doğrulama, minimum tutar kontrolü, stok kontrolü
+  - 03_05_03 BACS_OS OrderStatusWorkflow: Sipariş durum akışı, durum geçişleri, durum geçmişi
+  - 03_05_04 BACS_OS OrderSearch: Sipariş arama, filtreleme, raporlama
+  - 03_05_05 BACS_OS OrderCancellation: Sipariş iptal işlemleri, iptal kuralları, iade süreci
+- 03_06 BACS Time Slot Service
+  - 03_06_01 BACS_TSS SlotDefinition: Zaman slotu tanımlama (09-12, 12-15, 15-18, 18-21), slot yapılandırması
+  - 03_06_02 BACS_TSS SlotAvailability: Slot müsaitlik kontrolü, kapasite yönetimi
+  - 03_06_03 BACS_TSS SlotReservation: Slot rezervasyonu, slot atama, slot kilit
+  - 03_06_04 BACS_TSS SlotDeliveryWindow: Teslimat penceresi yönetimi, 1 saatlik teslimat süresi
+- 03_07 BACS Location Service
+  - 03_07_01 BACS_LS Geocoding: Adres-coordinat dönüşümü, harita entegrasyonu
+  - 03_07_02 BACS_LS DistanceCalculation: Mesafe hesaplama, 10km çap kontrolü, il bazlı filtreleme
+  - 03_07_03 BACS_LS LocationBasedSearch: Konum bazlı arama, yakınlık sıralaması
+  - 03_07_04 BACS_LS AddressValidation: Adres doğrulama, adres standardizasyonu
+- 03_08 BACS Courier Integration Service
+  - 03_08_01 BACS_CIS CourierAPIIntegration: Kurye API entegrasyonu (paket taxi sistemleri), webhook yönetimi
+  - 03_08_02 BACS_CIS OrderAssignment: Sipariş atama, en yakın kurye seçimi, otomatik atama
+  - 03_08_03 BACS_CIS DeliveryTracking: Teslimat takibi, kurye konum güncellemeleri, durum senkronizasyonu
+  - 03_08_04 BACS_CIS DeliveryStatusSync: Teslimat durumu senkronizasyonu, webhook işleme, durum güncellemeleri
+  - 03_08_05 BACS_CIS CourierCommunication: Kurye ile iletişim, bildirim gönderme, mesajlaşma
+- 03_09 BACS Payment Service
+  - 03_09_01 BACS_PAS PaymentGateway: Ödeme gateway entegrasyonu, ödeme işleme
+  - 03_09_02 BACS_PAS PaymentProcessing: Ödeme işleme, ödeme doğrulama, ödeme geçmişi
+  - 03_09_03 BACS_PAS RefundProcessing: İade işleme, iade kuralları, iade onayı
+  - 03_09_04 BACS_PAS PaymentMethods: Ödeme yöntemleri yönetimi, kart kaydetme, cüzdan entegrasyonu
+- 03_10 BACS Commission Service
+  - 03_10_01 BACS_CS CommissionCalculation: Komisyon hesaplama, yüzde bazlı komisyon, kurallar
+  - 03_10_02 BACS_CS CommissionTracking: Komisyon takibi, komisyon geçmişi, raporlama
+  - 03_10_03 BACS_CS PayoutManagement: Ödeme yönetimi, ödeme talepleri, ödeme onayı
+  - 03_10_04 BACS_CS DeliveryFeeCalculation: Kargo ücreti hesaplama, ücretsiz kargo eşiği, dinamik ücret
+- 03_11 BACS Notification Service
+  - 03_11_01 BACS_NS PushNotification: Push bildirim servisi, FCM/APNS entegrasyonu
+  - 03_11_02 BACS_NS SMSEmailService: SMS ve email servisi, şablon yönetimi
+  - 03_11_03 BACS_NS NotificationTemplates: Bildirim şablonları, çok dilli destek, değişken yönetimi
+  - 03_11_04 BACS_NS NotificationRouting: Bildirim yönlendirme, kanal seçimi, önceliklendirme
+  - 03_11_05 BACS_NS DeliveryStatusNotifications: Teslimat durumu bildirimleri, gerçek zamanlı güncellemeler
+- 03_12 BACS Review & Rating Service
+  - 03_12_01 BACS_RRS ReviewCRUD: Değerlendirme CRUD işlemleri, yorum yönetimi
+  - 03_12_02 BACS_RRS RatingCalculation: Puan hesaplama, ortalama puan, puan dağılımı
+  - 03_12_03 BACS_RRS ReviewModeration: Değerlendirme moderasyonu, uygunsuz içerik kontrolü
+  - 03_12_04 BACS_RRS ReviewAnalytics: Değerlendirme analitiği, trend analizi
+- 03_13 BACS Logging & Audit
+  - 03_13_01 BACS_LA StructuredLogging: Yapılandırılmış loglama, log formatı, log seviyeleri
+  - 03_13_01 BACS_LA AuditTrail: Denetim izi, kimlik doğrulama logları, işlem geçmişi
+  - 03_13_03 BACS_LA LogSearchExport: Log arama, filtreleme, dışa aktarma
+  - 03_13_04 BACS_LA PIIMasking: Kişisel veri maskeleme, gizlilik koruması
+- 03_14 BACS Telemetry & Metrics
+  - 03_14_01 BACS_TM PerformanceMetrics: Performans metrikleri, yanıt süreleri, işlem metrikleri
+  - 03_14_02 BACS_TM HealthChecks: Sağlık kontrolleri, servis durumu, bağımlılık kontrolü
+  - 03_14_03 BACS_TM MonitoringDashboard: İzleme panosu, metrik görselleştirme, uyarılar
+  - 03_14_04 BACS_TM BusinessMetrics: İş metrikleri, sipariş istatistikleri, gelir metrikleri
+- 03_15 BACS Storage & Backup
+  - 03_15_01 BACS_SB DataBackup: Veri yedekleme, otomatik yedekleme, yedekleme stratejisi
+  - 03_15_02 BACS_SB EncryptionKeyManagement: Şifreleme anahtarı yönetimi, at-rest/in-transit şifreleme
+  - 03_15_03 BACS_SB DataRetention: Veri saklama politikaları, veri yaşam döngüsü, arşivleme
+  - 03_15_04 BACS_SB MediaStorage: Medya depolama, CDN entegrasyonu, görsel optimizasyonu
+
+## 04 Product & Inventory Management
+- 04_01 PIM Product Catalog
+  - 04_01_01 PIM_PC ProductTaxonomy: Ürün taksonomisi, kategori hiyerarşisi, etiketleme
+  - 04_01_02 PIM_PC ProductAttributes: Ürün özellikleri, özellik şablonları, özellik değerleri
+  - 04_01_03 PIM_PC ProductVariants: Ürün varyantları, boyut/ağırlık seçenekleri
+  - 04_01_04 PIM_PC ProductSearchIndex: Ürün arama indeksi, full-text search, filtreleme
+- 04_02 PIM Product Information Management
+  - 04_02_01 PIM_PIM ProductionInfo: Üretim bilgileri, üretim tarihi, hasat tarihi
+  - 04_02_02 PIM_PIM CertificationInfo: Sertifikasyon bilgileri, organik sertifika, kalite belgeleri
+  - 04_02_03 PIM_PIM TreatmentInfo: İlaçlama bilgileri, kullanılan ilaçlar, uygulama tarihleri
+  - 04_02_04 PIM_PIM QualityInfo: Kalite bilgileri, kalite skorları, kalite belgeleri
+- 04_03 PIM Inventory Management
+  - 04_03_01 PIM_IM StockLevels: Stok seviyeleri, gerçek zamanlı stok takibi
+  - 04_03_02 PIM_IM StockMovements: Stok hareketleri, stok giriş/çıkış, stok transferi
+  - 04_03_03 PIM_IM StockReservation: Stok rezervasyonu, sipariş için stok ayırma, rezervasyon süresi
+  - 04_03_04 PIM_IM StockAlerts: Stok uyarıları, düşük stok bildirimleri, kritik seviye
+- 04_04 PIM Batch & Lot Management
+  - 04_04_01 PIM_BLM BatchTracking: Parti takibi, parti numarası, parti geçmişi
+  - 04_04_02 PIM_BLM ExpiryManagement: Son kullanma tarihi yönetimi, tarih uyarıları
+  - 04_04_03 PIM_BLM LotTraceability: Parti izlenebilirliği, tedarik zinciri takibi
+- 04_05 PIM Product Media Management
+  - 04_05_01 PIM_PMM ImageUpload: Görsel yükleme, çoklu görsel desteği, görsel doğrulama
+  - 04_05_02 PIM_PMM ImageProcessing: Görsel işleme, optimizasyon, thumbnail oluşturma
+  - 04_05_03 PIM_PMM MediaStorage: Medya depolama, CDN entegrasyonu, görsel URL yönetimi
+  - 04_05_04 PIM_PMM MediaModeration: Medya moderasyonu, uygunsuz içerik kontrolü
+
+## 05 Order & Time Slot Management
+- 05_01 OTSM Order Lifecycle
+  - 05_01_01 OTSM_OL OrderCreation: Sipariş oluşturma, sepetten sipariş, sipariş doğrulama
+  - 05_01_02 OTSM_OL OrderValidation: Sipariş doğrulama, minimum tutar kontrolü, stok kontrolü, adres kontrolü
+  - 05_01_03 OTSM_OL OrderStatusWorkflow: Sipariş durum akışı, durum geçişleri, durum kuralları
+  - 05_01_04 OTSM_OL OrderCancellation: Sipariş iptali, iptal kuralları, iptal nedenleri, iade süreci
+  - 05_01_05 OTSM_OL OrderCompletion: Sipariş tamamlama, teslimat onayı, ödeme tamamlama
+- 05_02 OTSM Time Slot Management
+  - 05_02_01 OTSM_TSM SlotConfiguration: Zaman slotu yapılandırması, slot tanımları, slot saatleri
+  - 05_02_02 OTSM_TSM SlotAvailability: Slot müsaitlik kontrolü, kapasite yönetimi, slot rezervasyonu
+  - 05_02_03 OTSM_TSM SlotAssignment: Slot atama, sipariş-slot eşleştirme, slot kilit
+  - 05_02_04 OTSM_TSM SlotDeliveryWindow: Teslimat penceresi, 1 saatlik teslimat süresi, teslimat zamanı
+  - 05_02_05 OTSM_TSM SlotCutoffTimes: Slot kapanış zamanları, sipariş alma son saatleri
+- 05_03 OTSM Order Routing
+  - 05_03_01 OTSM_OR SellerAssignment: Satıcı atama, en yakın satıcı seçimi, stok bazlı atama
+  - 05_03_02 OTSM_OR CourierAssignment: Kurye atama, en yakın kurye seçimi, yük optimizasyonu
+  - 05_03_03 OTSM_OR RouteOptimization: Rota optimizasyonu, çoklu teslimat, rota planlama
+- 05_04 OTSM Order Fulfillment
+  - 05_04_01 OTSM_OF OrderPicking: Sipariş toplama, paketleme listesi, toplama sırası
+  - 05_04_02 OTSM_OF PackagePreparation: Paket hazırlama, paket doğrulama, paket fotoğrafı
+  - 05_04_03 OTSM_OF QualityCheck: Kalite kontrolü, paket kontrolü, eksik/hatalı ürün kontrolü
+- 05_05 OTSM Order Tracking
+  - 05_05_01 OTSM_OT RealTimeTracking: Gerçek zamanlı sipariş takibi, konum güncellemeleri
+  - 05_05_02 OTSM_OT StatusUpdates: Durum güncellemeleri, durum bildirimleri, durum geçmişi
+  - 05_05_03 OTSM_OT ETAEstimation: Tahmini varış süresi, rota bazlı tahmin, trafik entegrasyonu
+- 05_06 OTSM Order Analytics
+  - 05_06_01 OTSM_OA OrderMetrics: Sipariş metrikleri, sipariş istatistikleri, trend analizi
+  - 05_06_02 OTSM_OA PerformanceAnalytics: Performans analitiği, teslimat süresi analizi, başarı oranı
+  - 05_06_03 OTSM_OA DemandForecasting: Talep tahmini, mevsimsel trendler, stok planlama
+
+## 06 Courier & Logistics Integration
+- 06_01 CLI Courier API Integration
+  - 06_01_01 CLI_CAI CourierProviderIntegration: Kurye sağlayıcı API entegrasyonu, paket taxi sistemleri
+  - 06_01_02 CLI_CAI WebhookManagement: Webhook yönetimi, webhook doğrulama, webhook işleme
+  - 06_01_03 CLI_CAI APIAuthentication: API kimlik doğrulama, API anahtarları, güvenlik
+  - 06_01_04 CLI_CAI ErrorHandling: Hata yönetimi, retry mekanizması, fallback stratejileri
+- 06_02 CLI Order Assignment
+  - 06_02_01 CLI_OA NearestCourierSelection: En yakın kurye seçimi, konum bazlı eşleştirme
+  - 06_02_02 CLI_OA AutoAssignment: Otomatik atama, algoritma bazlı atama, yük dengeleme
+  - 06_02_03 CLI_OA ManualAssignment: Manuel atama, admin atama, atama geçmişi
+  - 06_02_04 CLI_OA AssignmentOptimization: Atama optimizasyonu, çoklu sipariş atama, rota optimizasyonu
+- 06_03 CLI Delivery Tracking
+  - 06_03_01 CLI_DT RealTimeLocation: Gerçek zamanlı konum takibi, GPS entegrasyonu
+  - 06_03_02 CLI_DT StatusSynchronization: Durum senkronizasyonu, kurye durum güncellemeleri
+  - 06_03_03 CLI_DT DeliveryMilestones: Teslimat kilometre taşları, önemli durumlar, zaman damgaları
+  - 06_03_04 CLI_DT RouteTracking: Rota takibi, rota geçmişi, sapma tespiti
+- 06_04 CLI Delivery Status Management
+  - 06_04_01 CLI_DSM StatusWorkflow: Teslimat durum akışı, durum geçişleri, durum kuralları
+  - 06_04_02 CLI_DSM StatusNotifications: Durum bildirimleri, müşteri/satıcı bildirimleri
+  - 06_04_03 CLI_DSM StatusHistory: Durum geçmişi, durum logları, denetim izi
+  - 06_04_04 CLI_DSM ExceptionHandling: İstisna yönetimi, gecikme yönetimi, sorun çözümü
+- 06_05 CLI Delivery Confirmation
+  - 06_05_01 CLI_DC DeliveryProof: Teslimat kanıtı, fotoğraf, imza, OTP doğrulama
+  - 06_05_02 CLI_DC RecipientVerification: Alıcı doğrulama, kimlik kontrolü, yetki kontrolü
+  - 06_05_03 CLI_DC DeliveryCompletion: Teslimat tamamlama, ödeme onayı, sipariş kapatma
+- 06_06 CLI Communication & Notifications
+  - 06_06_01 CLI_CN CourierNotifications: Kurye bildirimleri, sipariş bildirimleri, rota bildirimleri
+  - 06_06_02 CLI_CN CustomerNotifications: Müşteri bildirimleri, kurye yaklaşıyor, teslimat bildirimi
+  - 06_06_03 CLI_CN SellerNotifications: Satıcı bildirimleri, kurye geldi, teslim alındı bildirimi
+  - 06_06_04 CLI_CN SMSPhoneIntegration: SMS/telefon entegrasyonu, arama yapma, mesaj gönderme
+
+## 07 Payment & Commission System
+- 07_01 PCS Payment Processing
+  - 07_01_01 PCS_PP PaymentGateway: Ödeme gateway entegrasyonu, çoklu gateway desteği
+  - 07_01_02 PCS_PP PaymentMethods: Ödeme yöntemleri, kart, cüzdan, nakit ödeme
+  - 07_01_03 PCS_PP PaymentProcessing: Ödeme işleme, ödeme doğrulama, ödeme onayı
+  - 07_01_04 PCS_PP PaymentSecurity: Ödeme güvenliği, PCI-DSS uyumluluğu, şifreleme
+  - 07_01_05 PCS_PP PaymentReconciliation: Ödeme mutabakatı, ödeme eşleştirme, hata yönetimi
+- 07_02 PCS Commission Management
+  - 07_02_01 PCS_CM CommissionRules: Komisyon kuralları, yüzde bazlı komisyon, sabit komisyon
+  - 07_02_02 PCS_CM CommissionCalculation: Komisyon hesaplama, sipariş bazlı hesaplama, dinamik komisyon
+  - 07_02_03 PCS_CM CommissionTracking: Komisyon takibi, komisyon geçmişi, komisyon raporları
+  - 07_02_04 PCS_CM CommissionDistribution: Komisyon dağıtımı, satıcı/kurye komisyonu, platform komisyonu
+- 07_03 PCS Delivery Fee Management
+  - 07_03_01 PCS_DFM FeeCalculation: Kargo ücreti hesaplama, mesafe bazlı ücret, ağırlık bazlı ücret
+  - 07_03_02 PCS_DFM FreeShippingThreshold: Ücretsiz kargo eşiği, eşik kontrolü, kampanya entegrasyonu
+  - 07_03_03 PCS_DFM DynamicPricing: Dinamik fiyatlandırma, yoğunluk bazlı ücret, zaman bazlı ücret
+- 07_04 PCS Payout Management
+  - 07_04_01 PCS_PM PayoutRequests: Ödeme talepleri, talep oluşturma, talep onayı
+  - 07_04_02 PCS_PM PayoutProcessing: Ödeme işleme, banka transferi, ödeme onayı
+  - 07_04_03 PCS_PM PayoutScheduling: Ödeme planlama, otomatik ödeme, ödeme takvimi
+  - 07_04_04 PCS_PM PayoutHistory: Ödeme geçmişi, ödeme raporları, ödeme detayları
+- 07_05 PCS Refund Management
+  - 07_05_01 PCS_RM RefundRules: İade kuralları, iade koşulları, iade süresi
+  - 07_05_02 PCS_RM RefundProcessing: İade işleme, iade onayı, iade iptali
+  - 07_05_03 PCS_RM RefundDistribution: İade dağıtımı, komisyon iadesi, satıcı iadesi
+  - 07_05_04 PCS_RM RefundTracking: İade takibi, iade durumu, iade geçmişi
+- 07_06 PCS Financial Reporting
+  - 07_06_01 PCS_FR TransactionReports: İşlem raporları, ödeme raporları, iade raporları
+  - 07_06_02 PCS_FR CommissionReports: Komisyon raporları, satıcı komisyon raporları, platform gelir raporları
+  - 07_06_03 PCS_FR FinancialAnalytics: Finansal analitik, gelir analizi, trend analizi
+  - 07_06_04 PCS_FR TaxManagement: Vergi yönetimi, vergi hesaplama, vergi raporları
+
+## 08 Notification & Tracking System
+- 08_01 NTS Push Notification Service
+  - 08_01_01 NTS_PNS MobilePush: Mobil push bildirimleri, FCM/APNS entegrasyonu
+  - 08_01_02 NTS_PNS NotificationDelivery: Bildirim teslimatı, teslimat raporu, başarısız teslimat yönetimi
+  - 08_01_03 NTS_PNS NotificationScheduling: Bildirim planlama, zamanlanmış bildirimler, gecikmeli bildirimler
+- 08_02 NTS SMS & Email Service
+  - 08_02_01 NTS_SES SMSService: SMS servisi, SMS gateway entegrasyonu, SMS şablonları
+  - 08_02_02 NTS_SES EmailService: Email servisi, email gateway entegrasyonu, email şablonları
+  - 08_02_03 NTS_SES TemplateManagement: Şablon yönetimi, çok dilli şablonlar, değişken yönetimi
+- 08_03 NTS Notification Templates
+  - 08_03_01 NTS_NT MultilingualTemplates: Çok dilli şablonlar, dil seçimi, yerelleştirme
+  - 08_03_02 NTS_NT VariableManagement: Değişken yönetimi, dinamik içerik, kişiselleştirme
+  - 08_03_03 NTS_NT TemplateVersioning: Şablon versiyonlama, şablon geçmişi, geri alma
+- 08_04 NTS Event-Driven Notifications
+  - 08_04_01 NTS_EDN OrderEvents: Sipariş olayları, sipariş durumu değişiklikleri, sipariş bildirimleri
+  - 08_04_02 NTS_EDN DeliveryEvents: Teslimat olayları, kurye durumu, teslimat bildirimleri
+  - 08_04_03 NTS_EDN PaymentEvents: Ödeme olayları, ödeme durumu, ödeme bildirimleri
+  - 08_04_04 NTS_EDN SystemEvents: Sistem olayları, sistem bildirimleri, duyurular
+- 08_05 NTS Real-Time Tracking
+  - 08_05_01 NTS_RTT LocationUpdates: Konum güncellemeleri, gerçek zamanlı konum, konum geçmişi
+  - 08_05_02 NTS_RTT StatusBroadcasting: Durum yayınlama, WebSocket entegrasyonu, gerçek zamanlı güncellemeler
+  - 08_05_03 NTS_RTT ETANotifications: Tahmini varış süresi bildirimleri, yaklaşıyor bildirimleri
+- 08_06 NTS Notification Preferences
+  - 08_06_01 NTS_NP UserPreferences: Kullanıcı tercihleri, bildirim ayarları, kanal seçimi
+  - 08_06_02 NTS_NP QuietHours: Sessiz saatler, bildirim kapatma, zaman pencereleri
+  - 08_06_03 NTS_NP NotificationHistory: Bildirim geçmişi, okunma durumu, bildirim logları
+
+## 09 Admin Panel
+- 09_01 AP User Management
+  - 09_01_01 AP_UM UserCRUD: Kullanıcı CRUD işlemleri, kullanıcı listesi, kullanıcı detayları
+  - 09_01_02 AP_UM RoleManagement: Rol yönetimi, yetki atama, rol matrisi
+  - 09_01_03 AP_UM AccountStatus: Hesap durumu yönetimi, askıya alma, aktif/pasif durum
+  - 09_01_04 AP_UM UserVerification: Kullanıcı doğrulama, belge kontrolü, onay süreci
+- 09_02 AP Seller Management
+  - 09_02_01 AP_SM SellerCRUD: Satıcı CRUD işlemleri, satıcı listesi, satıcı detayları
+  - 09_02_02 AP_SM SellerVerification: Satıcı doğrulama, belge kontrolü, onay süreci
+  - 09_02_03 AP_SM SellerPerformance: Satıcı performansı, performans metrikleri, değerlendirme
+  - 09_02_04 AP_SM SellerSuspension: Satıcı askıya alma, yasaklama, uyarı yönetimi
+- 09_03 AP Product Management
+  - 09_03_01 AP_PM ProductModeration: Ürün moderasyonu, içerik kontrolü, uygunsuz içerik yönetimi
+  - 09_03_02 AP_PM ProductApproval: Ürün onayı, onay süreci, red/onay işlemleri
+  - 09_03_03 AP_PM ProductCategories: Ürün kategorileri yönetimi, kategori oluşturma, kategori düzenleme
+  - 09_03_04 AP_PM ProductReports: Ürün raporları, ürün istatistikleri, trend analizi
+- 09_04 AP Order Management
+  - 09_04_01 AP_OM OrderOverview: Sipariş genel bakış, sipariş listesi, sipariş filtreleme
+  - 09_04_02 AP_OM OrderIntervention: Sipariş müdahalesi, sipariş düzenleme, sipariş iptali
+  - 09_04_03 AP_OM OrderAnalytics: Sipariş analitiği, sipariş metrikleri, trend analizi
+  - 09_04_04 AP_OM DisputeResolution: Anlaşmazlık çözümü, şikayet yönetimi, iade yönetimi
+- 09_05 AP Courier Management
+  - 09_05_01 AP_CM CourierProviderManagement: Kurye sağlayıcı yönetimi, sağlayıcı ekleme, sağlayıcı ayarları
+  - 09_05_02 AP_CM CourierPerformance: Kurye performansı, performans metrikleri, değerlendirme
+  - 09_05_03 AP_CM DeliveryAnalytics: Teslimat analitiği, teslimat metrikleri, başarı oranı
+  - 09_05_04 AP_CM RouteOptimization: Rota optimizasyonu, rota analizi, optimizasyon önerileri
+- 09_06 AP Financial Management
+  - 09_06_01 AP_FM CommissionSettings: Komisyon ayarları, komisyon kuralları, komisyon oranları
+  - 09_06_02 AP_FM PayoutManagement: Ödeme yönetimi, ödeme onayı, ödeme geçmişi
+  - 09_06_03 AP_FM FinancialReports: Finansal raporlar, gelir raporları, komisyon raporları
+  - 09_06_04 AP_FM RefundManagement: İade yönetimi, iade onayı, iade raporları
+- 09_07 AP System Configuration
+  - 09_07_01 AP_SC TimeSlotConfiguration: Zaman slotu yapılandırması, slot saatleri, slot kapasitesi
+  - 09_07_02 AP_SC DeliveryFeeConfiguration: Kargo ücreti yapılandırması, ücretsiz kargo eşiği, dinamik ücret
+  - 09_07_03 AP_SC MinimumOrderConfiguration: Minimum sipariş tutarı yapılandırması, bölgesel ayarlar
+  - 09_07_04 AP_SC CommissionConfiguration: Komisyon yapılandırması, komisyon kuralları, komisyon oranları
+- 09_08 AP Analytics & Reporting
+  - 09_08_01 AP_AR BusinessAnalytics: İş analitiği, gelir analizi, sipariş analizi
+  - 09_08_02 AP_AR UserAnalytics: Kullanıcı analitiği, kullanıcı davranışı, kullanıcı segmentasyonu
+  - 09_08_03 AP_AR PerformanceReports: Performans raporları, sistem performansı, servis performansı
+  - 09_08_04 AP_AR CustomReports: Özel raporlar, rapor oluşturma, rapor planlama
+- 09_09 AP Logs & Audit
+  - 09_09_01 AP_LA SystemLogs: Sistem logları, log arama, log filtreleme
+  - 09_09_02 AP_LA AuditTrail: Denetim izi, işlem geçmişi, kullanıcı aktiviteleri
+  - 09_09_03 AP_LA SecurityLogs: Güvenlik logları, güvenlik olayları, güvenlik uyarıları
+  - 09_09_04 AP_LA LogExport: Log dışa aktarma, log arşivleme, log saklama
+
+## 10 Market Integration (Future Phase)
+- 10_01 MI Market Onboarding
+  - 10_01_01 MI_MO MarketRegistration: Market kayıt akışı, market doğrulama, belge yükleme
+  - 10_01_02 MI_MO MarketProfile: Market profili, market bilgileri, iletişim bilgileri
+  - 10_01_03 MI_MO MarketVerification: Market doğrulama, belge kontrolü, onay süreci
+- 10_02 MI Bulk Order Management
+  - 10_02_01 MI_BOM BulkOrderCreation: Toplu sipariş oluşturma, sipariş şablonları, sipariş planlama
+  - 10_02_02 MI_BOM BulkOrderProcessing: Toplu sipariş işleme, sipariş gruplama, sipariş optimizasyonu
+  - 10_02_03 MI_BOM BulkOrderTracking: Toplu sipariş takibi, sipariş durumu, teslimat takibi
+- 10_03 MI Market Inventory Integration
+  - 10_03_01 MI_MII InventorySync: Stok senkronizasyonu, market stok entegrasyonu, otomatik güncelleme
+  - 10_03_02 MI_MII InventoryReservation: Stok rezervasyonu, market için stok ayırma, rezervasyon yönetimi
+  - 10_03_03 MI_MII InventoryReporting: Stok raporlama, stok analizi, stok trendleri
+- 10_04 MI Market Pricing
+  - 10_04_01 MI_MP BulkPricing: Toplu fiyatlandırma, indirim kuralları, fiyat anlaşmaları
+  - 10_04_02 MI_MP PriceNegotiation: Fiyat pazarlığı, fiyat teklifleri, fiyat onayı
+  - 10_04_03 MI_MP PriceContracts: Fiyat sözleşmeleri, sözleşme yönetimi, sözleşme geçmişi
+
